@@ -1,5 +1,6 @@
 {
     "name": "mitsuki/http",
+    "description": "The HTTP component for the Mitsuki framework",
     "type": "library",
     "license": "MIT",
     "autoload": {
@@ -23,6 +24,7 @@
         }
     },
     "require": {
+        "php": "^8.4",
         "symfony/http-foundation": "^8.0"
     }
 }
