@@ -1,0 +1,27 @@
+{
+    "name": "mitsuki/http",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Mitsuki\\Http\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "zgeniusecoders",
+            "email": "zgeniusecoders@gmail.com"
+        }
+    ],
+    "require-dev": {
+        "pestphp/pest": "^4.3"
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "require": {
+        "symfony/http-foundation": "^8.0"
+    }
+}
